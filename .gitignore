@@ -23,6 +23,8 @@
 # misc
 .DS_Store
 *.pem
+# Tesla Fleet API public key (public by design, served for Home Assistant)
+!/public/.well-known/appspecific/com.tesla.3p.public-key.pem
 
 # debug
 npm-debug.log*
