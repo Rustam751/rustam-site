@@ -44,7 +44,7 @@ Repository: https://github.com/Abdoul1996/Alzheimer_Classification
 
 ### DriveShare
 
-Concept and prototype for a peer-to-peer parking marketplace, made as a four-person HCI course project (Fall 2025). I built the project website.
+Concept and prototype for a peer-to-peer parking marketplace, made as an HCI course project (Fall 2025). I designed and built the project website.
 
 Project site: https://driveshare.mukhtarov.dev/  
 Repository: https://github.com/Rustam751/driveshare-app

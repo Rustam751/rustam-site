@@ -233,11 +233,11 @@ export const projects: Project[] = [
     name: "DriveShare",
     period: "Fall 2025",
     blurb:
-      "Concept and prototype for a peer-to-peer parking marketplace: homeowners rent out driveways and drivers reserve them. A four-person HCI course project that went from student interviews to Figma prototypes. I built the project website.",
-    impact: "Team project: three prototype rounds and a 3-participant think-aloud test",
+      "Concept and prototype for a peer-to-peer parking marketplace: homeowners rent out driveways and drivers reserve them. An HCI course project that went from student interviews to Figma prototypes. I designed and built the project website.",
+    impact: "Three prototype rounds and a 3-participant think-aloud test",
     bullets: [
-      "Front-end developer on a four-person team: built the project website with Next.js, React, TypeScript and Tailwind CSS.",
-      "The team ran student interviews, made a paper prototype and then mid-fi and hi-fi Figma prototypes, and tested the mid-fi version with three think-aloud participants.",
+      "Designed and built the project website with Next.js, React, TypeScript and Tailwind CSS.",
+      "The project included student interviews, a paper prototype, mid-fi and hi-fi Figma prototypes, and a think-aloud test of the mid-fi version with three participants.",
     ],
     tags: ["Next.js", "Tailwind", "Figma", "HCI"],
     links: [

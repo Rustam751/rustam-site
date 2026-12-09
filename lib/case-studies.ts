@@ -307,15 +307,15 @@ export const caseStudies: Record<string, CaseStudy> = {
 
   driveshare: {
     metaDescription:
-      "Case study: DriveShare, a four-person HCI course project for a peer-to-peer parking marketplace. Interviews, Figma prototypes, usability testing and a Next.js site.",
+      "Case study: DriveShare, an HCI course project for a peer-to-peer parking marketplace. Interviews, Figma prototypes, usability testing and a Next.js site.",
     intro:
-      "DriveShare is a concept for a peer-to-peer parking marketplace: homeowners rent out driveways and drivers reserve them. It was a four-person HCI course project. I was the front-end developer and built the project website.",
-    role: "Team of four · front-end developer",
+      "DriveShare is a concept for a peer-to-peer parking marketplace: homeowners rent out driveways and drivers reserve them. It was an HCI course project. I designed and built the project website.",
+    role: "HCI course project · website design and build",
     solo: false,
     highlights: [
       { value: "3", label: "prototype rounds: lo-fi, mid-fi and hi-fi" },
       { value: "3", label: "participants in the think-aloud test" },
-      { value: "10", label: "Nielsen heuristics in the team's own review" },
+      { value: "10", label: "Nielsen heuristics in the project's own review" },
       { value: "4", label: "personas: two students and two driveway owners" },
     ],
     note:
@@ -325,11 +325,11 @@ export const caseStudies: Record<string, CaseStudy> = {
       items: [
         {
           title: "Interviews",
-          text: "The team ran semi-structured interviews with commuting students. Safety and reliability came out as important as price.",
+          text: "Semi-structured interviews with commuting students. Safety and reliability came out as important as price.",
         },
         {
           title: "Themes and personas",
-          text: "Interview notes were grouped into four themes: safety, convenience, interaction and current issues. The team also wrote four personas (two students and two driveway owners), an empathy map and an experience map.",
+          text: "Interview notes were grouped into four themes: safety, convenience, interaction and current issues. The project also has four personas (two students and two driveway owners), an empathy map and an experience map.",
         },
         {
           title: "Lo-fi prototype",
@@ -345,7 +345,7 @@ export const caseStudies: Record<string, CaseStudy> = {
         },
         {
           title: "Hi-fi prototype",
-          text: "Before the final version the team reviewed the design against Nielsen's 10 usability heuristics and recorded one issue per heuristic with its fixes. The report says all ten were addressed in the high-fidelity Figma prototype, which has separate renter and homeowner flows.",
+          text: "Before the final version the design was reviewed against Nielsen's 10 usability heuristics, with one issue per heuristic recorded with its fixes. The report says all ten were addressed in the high-fidelity Figma prototype, which has separate renter and homeowner flows.",
         },
       ],
     },
@@ -353,14 +353,14 @@ export const caseStudies: Record<string, CaseStudy> = {
       {
         title: "The problem",
         paragraphs: [
-          "Drivers waste time circling for parking while many homeowners have driveway space that sits unused. In the team's interviews, commuting students reported spending roughly 10 to 30 minutes looking for a spot before class.",
+          "Drivers waste time circling for parking while many homeowners have driveway space that sits unused. In the interviews, commuting students reported spending roughly 10 to 30 minutes looking for a spot before class.",
           "The idea: homeowners list driveway space for set time windows and drivers reserve a slot. Time-boxed reservations are meant to reduce conflicts and overstays.",
         ],
       },
       {
         title: "My part",
         paragraphs: [
-          "I was the front-end developer on a four-person team. I built the project website with Next.js, React, TypeScript and Tailwind CSS, and contributed to the driver and host flow design and the HCI write-ups.",
+          "I designed and built the project website with Next.js, React, TypeScript and Tailwind CSS. I also designed the app prototypes in Figma, from the paper version to the hi-fi one with renter and homeowner flows, and ran the think-aloud test.",
         ],
         bullets: [
           "A landing page that explains the idea, the three-step journey (search, reserve, park) and the safety approach.",
@@ -383,7 +383,7 @@ export const caseStudies: Record<string, CaseStudy> = {
           "The landing and features pages describe the intended product, including in-app payment and host payouts. None of that is implemented, and the listings on the landing page are placeholder text.",
           "The feature images are generated concept images, not screenshots of an app.",
           "Usability testing was small and qualitative. The documented think-aloud round had three participants.",
-          "The heuristic review was done by the team itself, not by outside evaluators.",
+          "The heuristic review was done within the project, not by outside evaluators.",
         ],
       },
     ],
