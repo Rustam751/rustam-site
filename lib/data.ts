@@ -233,13 +233,14 @@ export const projects: Project[] = [
     name: "DriveShare",
     period: "Fall 2025",
     blurb:
-      "Concept and prototype for a peer-to-peer parking marketplace: homeowners rent out driveways and drivers reserve them. An HCI course project that went from student interviews to Figma prototypes. I designed and built the project website.",
+      "Concept and prototype for a peer-to-peer parking marketplace: homeowners rent out driveways and drivers reserve them. An HCI course project that went from student interviews to Figma prototypes. I designed and built the project website and a small React Native prototype of the app that runs on made-up data.",
     impact: "Three prototype rounds and a 3-participant think-aloud test",
     bullets: [
       "Designed and built the project website with Next.js, React, TypeScript and Tailwind CSS.",
+      "Wrote a small clickable prototype of the driver and homeowner screens in React Native (Expo), with three made-up listings and no backend.",
       "The project included student interviews, a paper prototype, mid-fi and hi-fi Figma prototypes, and a think-aloud test of the mid-fi version with three participants.",
     ],
-    tags: ["Next.js", "Tailwind", "Figma", "HCI"],
+    tags: ["Next.js", "Tailwind", "React Native", "Figma", "HCI"],
     links: [
       { label: "Project site", href: "https://driveshare.mukhtarov.dev/" },
       { label: "GitHub", href: "https://github.com/Rustam751/driveshare-app" },

@@ -319,7 +319,7 @@ export const caseStudies: Record<string, CaseStudy> = {
       { value: "4", label: "personas: two students and two driveway owners" },
     ],
     note:
-      "This is a design project, not a working marketplace. The app exists as Figma prototypes and the website presents the research and design work. The website has no database, booking or payment code.",
+      "This is a design project, not a working marketplace. The app exists as Figma prototypes and a small coded prototype that runs on made-up data. The website presents the research and design work. Nothing here has a database, booking or payment code.",
     steps: {
       heading: "How the project ran",
       items: [
@@ -360,7 +360,7 @@ export const caseStudies: Record<string, CaseStudy> = {
       {
         title: "My part",
         paragraphs: [
-          "I designed and built the project website with Next.js, React, TypeScript and Tailwind CSS. I also designed the app prototypes in Figma, from the paper version to the hi-fi one with renter and homeowner flows, and ran the think-aloud test.",
+          "I designed and built the project website with Next.js, React, TypeScript and Tailwind CSS. I also designed the app prototypes in Figma, from the paper version to the hi-fi one with renter and homeowner flows, and ran the think-aloud test. I also wrote a small clickable prototype of the driver and homeowner screens in React Native (Expo). It is in the same repository, in the mobile-prototype folder.",
         ],
         bullets: [
           "A landing page that explains the idea, the three-step journey (search, reserve, park) and the safety approach.",
@@ -380,6 +380,7 @@ export const caseStudies: Record<string, CaseStudy> = {
         title: "Limits",
         bullets: [
           "This is a design project. Prototype functionality is not real: nothing is saved, booked or paid for.",
+          "The coded prototype runs on three made-up listings. Its search returns all of them whatever is typed, and a text placeholder stands where a map would be.",
           "The landing and features pages describe the intended product, including in-app payment and host payouts. None of that is implemented, and the listings on the landing page are placeholder text.",
           "The feature images are generated concept images, not screenshots of an app.",
           "Usability testing was small and qualitative. The documented think-aloud round had three participants.",
@@ -389,6 +390,7 @@ export const caseStudies: Record<string, CaseStudy> = {
     ],
     stack: [
       { group: "Website", items: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Biome"] },
+      { group: "Coded prototype", items: ["React Native", "Expo"] },
       { group: "Design and research", items: ["Figma", "FigJam", "Paper prototyping", "Think-aloud testing", "Heuristic evaluation"] },
     ],
   },
