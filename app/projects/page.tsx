@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import SectionTitle from "../components/SectionTitle";
 import ProjectsExplorer from "../components/ProjectsExplorer";
 import GitHubActivity from "../components/GitHubActivity";
+import OpenSource from "../components/OpenSource";
 import { projects } from "@/lib/data";
 
 export const metadata: Metadata = {
@@ -27,6 +28,7 @@ export default function ProjectsPage() {
       {/* Hidden heading so the project names (h3) sit under an h2 for screen readers */}
       <h2 className="sr-only">All projects</h2>
       <ProjectsExplorer projects={projects} />
+      <OpenSource />
       <GitHubActivity />
     </div>
   );

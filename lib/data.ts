@@ -34,6 +34,7 @@ export const skills = {
   "LLM & GenAI": [
     "RAG Pipelines",
     "Claude API",
+    "Ollama (local LLMs)",
     "LangChain",
     "LlamaIndex",
     "Hugging Face",
@@ -48,6 +49,7 @@ export const skills = {
     "TensorFlow",
     "Scikit-learn",
     "MONAI",
+    "3D Slicer",
     "Computer Vision",
     "OpenCV",
     "YOLO",
@@ -65,11 +67,13 @@ export const skills = {
     "Next.js",
     "React",
     "PostgreSQL",
+    "SQLite",
     "Docker",
     "GitHub Actions (CI)",
     "pytest",
     "Git",
     "Linux",
+    "Slurm (HPC)",
   ],
   Languages: [
     "English (Fluent)",
@@ -87,9 +91,12 @@ export const experience = [
     location: "San Francisco, CA",
     period: "Aug 2025 – Present",
     bullets: [
-      "Developing a 3D deep learning pipeline (PyTorch, MONAI) for automated segmentation of micro-CT data; targeting ≥0.85 Dice with a custom 3D U-Net.",
-      "Extracting medial-axis centerlines with curvature, radius, and torsion descriptors using VTK, VMTK, and SciPy.",
-      "Building a Python shape-analysis toolkit for segment classification and biomechanical modeling; reproducible, simulation-ready dataset.",
+      // Dice 0.85 is a target, never a result. No smoke-run number may be
+      // used here: the evaluation protocol is pre-registered.
+      "Built a 3D lumen segmentation pipeline for ex-vivo micro-CT of the human fallopian tube (PyTorch, MONAI DynUNet, Dice + BCE with deep supervision, sliding-window inference); targeting ≥0.85 Dice under a pre-registered leave-one-specimen-out cross-validation protocol.",
+      "Engineered chunked processing for volumes of up to 3 billion voxels on a 16 GB laptop, and ported training to a Slurm HPC cluster (NVIDIA A100), cutting iteration time from 283 ms to 75 ms (about one hour per 50,000-iteration fold).",
+      "Building reference lumen labels (scripted drafts, hand correction in 3D Slicer); pipeline has 253 automated tests.",
+      "Applying medial-axis extraction algorithms to generate centerlines with curvature, radius, and torsion descriptors using VTK, VMTK, and SciPy.",
     ],
   },
   {
@@ -121,10 +128,10 @@ export const education = [
     degree: "M.S., Artificial Intelligence & Data Science (in progress)",
     school: "San Francisco State University",
     location: "San Francisco, CA",
-    period: "Expected Dec 2026",
+    period: "Expected May 2027",
     details: [
       "Graduate Thesis: AI-Assisted Medial-Axis Modeling of the Human Fallopian Tube (Advisor: Prof. Kazunori Okada)",
-      "Building a 3D U-Net (PyTorch/MONAI) and a Python analysis toolkit (VTK/VMTK/SciPy)",
+      "Building a 3D lumen segmentation pipeline (PyTorch, MONAI DynUNet) and a Python analysis toolkit (VTK/VMTK/SciPy)",
     ],
   },
   {
@@ -162,6 +169,27 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    // Both repositories are private, so this card has no links.
+    // "In daily use" is the installed version only. Undo and the live
+    // connectors (last bullet) are merged and tested but not installed yet:
+    // never call them in daily use or in production until they are.
+    name: "Memory Hub",
+    period: "Nov 2026 – Present",
+    blurb:
+      "A self-hosted AI assistant that keeps what it learns as per-entity memory (git-backed files, SQLite FTS5 index) and answers from it. It runs on a Raspberry Pi and is in daily use. A local vision-language model on Ollama reads documents and handles private topics; only open content reaches the Claude API, with ID numbers and secrets redacted in code. Personal project; the code is private.",
+    impact: "On made-up test sets: local model 26 of 27 notes, Claude 21 of 21",
+    bullets: [
+      "Designed and built a self-hosted AI assistant that keeps what it learns as per-entity memory (git-backed files, SQLite FTS5 index) and answers from it; runs on a Raspberry Pi behind Tailscale and Caddy, in daily use.",
+      "Built privacy routing: a local vision-language model (Qwen3-VL 8B on Ollama, RTX 3070) reads documents and handles private topics; only open content reaches the Claude API, with ID numbers and secrets redacted in code.",
+      "Evaluated filing and answers on made-up test sets (local model 26 of 27 notes, Claude 21 of 21) with per-call cost logging; 554 service self-checks, 269 for the model layer, and 570+ page tests.",
+      "Directed the build with Claude Code as a multi-agent team (a product-manager agent and 17 specialist agents in separate git worktrees), with a security sign-off and a QA gate before every merge.",
+      "Added passkey (WebAuthn) device enrollment, encrypted nightly backups with a restore drill, undo for memory changes, and live Home Assistant and budget connectors with confirm-before-act.",
+    ],
+    tags: ["LLM", "Agents", "Claude API", "Ollama", "SQLite", "Self-hosting"],
+    links: [],
+    featured: true,
+  },
   {
     slug: "rag-document-assistant",
     name: "RAG Document Assistant",
@@ -216,7 +244,6 @@ export const projects: Project[] = [
       { label: "Project site", href: "https://driveshare.mukhtarov.dev/" },
       { label: "GitHub", href: "https://github.com/Rustam751/driveshare-app" },
     ],
-    featured: true,
   },
   {
     name: "Job Search Agent",
@@ -288,3 +315,39 @@ export const projects: Project[] = [
     links: [],
   },
 ];
+
+// Pull requests to other people's projects, shown on /projects.
+// The real fixes come first, the total after them: 97 of the 126 are
+// documentation corrections. The counts are a snapshot of the date below
+// (GitHub search: author Rustam751, merged, outside his own repositories).
+// Search again before changing a number, and never list an open pull
+// request as merged.
+export const openSource = {
+  // \u00a0 is a space that keeps the day and the month on one line.
+  asOf: "8\u00a0Dec\u00a02026",
+  since: "Nov\u00a02026",
+  mergedLink:
+    "https://github.com/search?q=author%3ARustam751+is%3Apr+is%3Amerged+-user%3ARustam751&type=pullrequests",
+  rows: [
+    {
+      name: "Home Assistant core",
+      note: "11 merged",
+      text: "Fixed the ElevenLabs options flow resetting voice settings on every save, Hue scene transitions on V1 bridges, and the syslog auth facility.",
+    },
+    {
+      name: "actual-ai",
+      note: "13 merged",
+      text: "Fixed requests failing on current Claude models, validation of LLM replies (invented rule names, unchecked category ids), and whole-tag matching in notes.",
+    },
+    {
+      name: "In total",
+      note: "all projects",
+      text: "126 pull requests merged upstream in total, including 97 Home Assistant documentation corrections checked against the integrations' code, plus 3D Slicer, Actual Budget and WuzAPI.",
+    },
+    {
+      name: "In review",
+      note: "Open, not merged",
+      text: "MONAI (gradient checkpointing for clDice losses), whatsmeow (lost-disconnect fix), two 3D Slicer bug fixes.",
+    },
+  ],
+};

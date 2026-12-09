@@ -50,8 +50,9 @@ export default function AboutPage() {
             Dockerized services, and clean interfaces.
           </p>
           <p>
-            My recent work spans citation-grounded RAG systems, deployed ML inference APIs, and 3D
-            deep learning for medical imaging. I care about honest evaluation, reproducibility, and
+            My recent work spans citation-grounded RAG systems, a private LLM assistant with
+            long-term memory, deployed ML inference APIs, and 3D deep learning for medical imaging,
+            plus bug fixes merged into Home Assistant and other open-source projects. I care about honest evaluation, reproducibility, and
             shipping systems people can actually run — tests, CI, and Docker included.
           </p>
         </div>
